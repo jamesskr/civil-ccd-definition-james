@@ -80,5 +80,12 @@ export default defineConfig({
       dependencies: ['data-setup', 'users-auth-setup'],
       teardown: 'case-role-assignment-teardown',
     },
+    {
+      name: 'e2e-full-functionalJ',
+      use: { ...devices['Desktop Chrome'], headless: true,  viewport: { width: 1280, height: 1000 } },
+  
+      dependencies: ['data-setup', 'users-auth-setup'],
+      teardown: 'case-role-assignment-teardown',
+    },
   ],
 });
