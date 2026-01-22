@@ -27,9 +27,10 @@ export default class ClaimantSolicitorSpecSteps extends BaseExui {
     await super.idamActions.exuiLogin(claimantSolicitorUser);
   }
 
+
   async CreateClaimFastTrack1v1() {
     const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
-    await super.retryExuiEvent(
+   await super.retryExuiEvent(
       async () => {
         await createClaimSpecActions.checklist();
         await createClaimSpecActions.eligibiltySpec();
