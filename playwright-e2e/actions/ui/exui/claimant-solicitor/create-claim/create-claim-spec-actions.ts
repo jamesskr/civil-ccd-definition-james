@@ -40,6 +40,32 @@ export default class CreateClaimSpecActions extends BaseTestData {
     await claimantPage.submit();
   }
 
+  // NEW
+  async claimantCompany() {
+    const { claimantPage } = this.createClaimPageFactory;
+    await claimantPage.verifyContent();
+    await claimantPage.chooseCompanyAndEnterDetails();
+    super.setClaimant1PartyType = claimantDefendantPartyTypes.COMPANY;
+    await claimantPage.submit();
+  }
+
+  async claimantOrganisation() {
+    const { claimantPage } = this.createClaimPageFactory;
+    await claimantPage.verifyContent();
+    await claimantPage.chooseOrganisationAndEnterDetails();
+    super.setClaimant1PartyType = claimantDefendantPartyTypes.ORGANISATION;
+    await claimantPage.submit();
+  }
+
+  async claimantSoleTrader() {
+    const { claimantPage } = this.createClaimPageFactory;
+    await claimantPage.verifyContent();
+    await claimantPage.chooseSoleTraderAndEnterDetails();
+    super.setClaimant1PartyType = claimantDefendantPartyTypes.SOLE_TRADER;
+    await claimantPage.submit();
+  }
+  // END NEW
+
   async noAddAnotherClaimant() {
     const { addAnotherClaimantPage } = this.createClaimPageFactory;
     await addAnotherClaimantPage.verifyContent();

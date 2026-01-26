@@ -79,6 +79,126 @@ export default class ClaimantSolicitorSpecSteps extends BaseExui {
     );
   }
 
+  async CreateClaimSmallTrack1v1JAMESIndividual() {
+    const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
+    await super.retryExuiEvent(
+      async () => {
+        await createClaimSpecActions.checklist();
+        await createClaimSpecActions.eligibiltySpec();
+        await createClaimSpecActions.references();
+
+        await createClaimSpecActions.claimant();
+        //await createClaimSpecActions.claimantCompany();
+        //await createClaimSpecActions.claimantOrganisation();
+        //await createClaimSpecActions.claimantSoleTrader();
+
+        await createClaimSpecActions.noAddAnotherClaimant();
+        await createClaimSpecActions.claimantDetails();
+        await createClaimSpecActions.defendant();
+        await createClaimSpecActions.defendantDetails();
+        await createClaimSpecActions.noAddAnotherDefendant();
+        await createClaimSpecActions.claimDetailsSmallTrack();
+        await createClaimSpecActions.statementOfTruthCreateClaim();
+        await createClaimSpecActions.submitCreateClaim();
+      },
+      async () => {
+        await createClaimSpecActions.confirmCreateClaimSpec();
+      },
+      ccdEvents.CREATE_CLAIM_SPEC,
+      { verifySuccessEvent: false },
+    );
+  }
+
+  async CreateClaimSmallTrack1v1JAMESCompany() {
+    const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
+    await super.retryExuiEvent(
+      async () => {
+        await createClaimSpecActions.checklist();
+        await createClaimSpecActions.eligibiltySpec();
+        await createClaimSpecActions.references();
+
+        //await createClaimSpecActions.claimant();
+        await createClaimSpecActions.claimantCompany();
+        //await createClaimSpecActions.claimantOrganisation();
+        //await createClaimSpecActions.claimantSoleTrader();
+
+        await createClaimSpecActions.noAddAnotherClaimant();
+        await createClaimSpecActions.claimantDetails();
+        await createClaimSpecActions.defendant();
+        await createClaimSpecActions.defendantDetails();
+        await createClaimSpecActions.noAddAnotherDefendant();
+        await createClaimSpecActions.claimDetailsSmallTrack();
+        await createClaimSpecActions.statementOfTruthCreateClaim();
+        await createClaimSpecActions.submitCreateClaim();
+      },
+      async () => {
+        await createClaimSpecActions.confirmCreateClaimSpec();
+      },
+      ccdEvents.CREATE_CLAIM_SPEC,
+      { verifySuccessEvent: false },
+    );
+  }
+
+  async CreateClaimSmallTrack1v1JAMESOrganisation() {
+    const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
+    await super.retryExuiEvent(
+      async () => {
+        await createClaimSpecActions.checklist();
+        await createClaimSpecActions.eligibiltySpec();
+        await createClaimSpecActions.references();
+
+        //await createClaimSpecActions.claimant();
+        //await createClaimSpecActions.claimantCompany();
+        await createClaimSpecActions.claimantOrganisation();
+        //await createClaimSpecActions.claimantSoleTrader();
+
+        await createClaimSpecActions.noAddAnotherClaimant();
+        await createClaimSpecActions.claimantDetails();
+        await createClaimSpecActions.defendant();
+        await createClaimSpecActions.defendantDetails();
+        await createClaimSpecActions.noAddAnotherDefendant();
+        await createClaimSpecActions.claimDetailsSmallTrack();
+        await createClaimSpecActions.statementOfTruthCreateClaim();
+        await createClaimSpecActions.submitCreateClaim();
+      },
+      async () => {
+        await createClaimSpecActions.confirmCreateClaimSpec();
+      },
+      ccdEvents.CREATE_CLAIM_SPEC,
+      { verifySuccessEvent: false },
+    );
+  }
+
+  async CreateClaimSmallTrack1v1JAMESSoleTrader() {
+    const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
+    await super.retryExuiEvent(
+      async () => {
+        await createClaimSpecActions.checklist();
+        await createClaimSpecActions.eligibiltySpec();
+        await createClaimSpecActions.references();
+
+        //await createClaimSpecActions.claimant();
+        //await createClaimSpecActions.claimantCompany();
+        //await createClaimSpecActions.claimantOrganisation();
+        await createClaimSpecActions.claimantSoleTrader();
+
+        await createClaimSpecActions.noAddAnotherClaimant();
+        await createClaimSpecActions.claimantDetails();
+        await createClaimSpecActions.defendant();
+        await createClaimSpecActions.defendantDetails();
+        await createClaimSpecActions.noAddAnotherDefendant();
+        await createClaimSpecActions.claimDetailsSmallTrack();
+        await createClaimSpecActions.statementOfTruthCreateClaim();
+        await createClaimSpecActions.submitCreateClaim();
+      },
+      async () => {
+        await createClaimSpecActions.confirmCreateClaimSpec();
+      },
+      ccdEvents.CREATE_CLAIM_SPEC,
+      { verifySuccessEvent: false },
+    );
+  }
+
   async CreateClaimSmallTrack2v1() {
     const { createClaimSpecActions } = this.claimantSolicitorActionsFactory;
     await super.retryExuiEvent(
